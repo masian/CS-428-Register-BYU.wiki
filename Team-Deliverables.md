@@ -1,5 +1,5 @@
 * [Organization Chart](https://github.com/masian/CS-428-Register-BYU/wiki/Organization-Chart)
-* [Requirement Document](https://github.com/masian/CS-428-Register-BYU/wiki/Requirements-Document)
+* [Requirements Document](https://github.com/masian/CS-428-Register-BYU/wiki/Requirements-Document)
 * [Pert & Gantt Charts](https://github.com/masian/CS-428-Register-BYU/wiki/Pert-&-Gantt-Charts)
 * [Design Document](https://github.com/masian/CS-428-Register-BYU/wiki/Design-Document)
 * [Test Plan and Specification](https://github.com/masian/CS-428-Register-BYU/wiki/Test-Plan-and-Specification)
