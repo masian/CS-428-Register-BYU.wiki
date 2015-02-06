@@ -14,6 +14,7 @@ Due Date: 31 Jan
         1. Improve search functionality
 
 # 2 - Wants
+1. Server Enhancements
 
 1. Core Registration
     1. Semester Planning
