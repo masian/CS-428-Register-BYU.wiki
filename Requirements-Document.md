@@ -5,6 +5,8 @@ Due Date: 31 Jan
 
 1. Server Enhancements
     1. Automate course updates
+    1. Support storing multiple semesters (3 semesters at least)
+
 1. Core Registration
     1. Semester Planning
         1. Support all available semester/term registrations
@@ -15,7 +17,8 @@ Due Date: 31 Jan
 
 # 2 - Wants
 1. Server Enhancements
-
+    1. Automation
+    
 1. Core Registration
     1. Semester Planning
         1. Ability to "sync"/"import" classes from MyMap for ease of registration
