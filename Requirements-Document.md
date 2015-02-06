@@ -2,6 +2,10 @@ Due Date: 31 Jan
 
 
 # Minimal viable product
+1 test list
+    1.1 requirement 1.1 
+    1.2 requirement 1.2
+        1.2.a requirement 1.2.a
 * Plan for 2 semesters
 * Save plans
 * Login ability 
