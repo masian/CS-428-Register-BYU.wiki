@@ -1,28 +1,32 @@
 Due Date: 31 Jan
 
 
-# Minimal viable product
+# 1 - Minimal viable product
 
-1 test list
-    1.1 requirement 1.1 
-    1.2 requirement 1.2
-        1.2.a requirement 1.2.a
-* Plan for 2 semesters
-* Save plans
-* Login ability 
-* Use already planned classes from MyMap
-* Organize Planned Classes
-* Plan GE
-* Integrate planning with registration
-* Automate backend semester course updating.
+1. Server Enhancements
+    1. Automate course updates
+1. Core Registration
+    1. Semester Planning
+        1. Support all available semester/term registrations
+        1. Save plans
+             1. Use CAS for authentication
+    1. Course Discovery
+        1. Improve search functionality
 
-# Wants
-* Auto planning
-* Discover Fun Classes Section
-* Find classes by Credit
-* Be done by March 15
-* increase traffic on site
-* Report research findings to BYU, website traffic and user feedback etc
+# 2 - Wants
+
+1. Core Registration
+    1. Semester Planning
+        1. Ability to "sync"/"import" classes from MyMap for ease of registration
+    1. Course Discovery
+        1. Add on-page ratings
+            1. Add the ability to sort classes by ratings
+        1. Find classes by:
+            1. Popularity
+            1. Easiness 
+            1. Credit
+     1. Social 
+         1. Share schedules/classes via Social media
 
 # Semester deliverable description
-By the end of this semester, we want to have implemented our minimal viable product. Our minimal viable product is focused on planning. We want the student to be able to plan their classes for the coming two semesters. This includes being able to save your plan and integrate it with your plans on MyMap. This way any saved courses on MyMap can be viewed within registerbyu.com. Our stretch goal is to see this application adopted into BYU's registration process. Integration with BYU will allow give us access to student information, such as grades and registration holdings, that students have voiced an interest in having while planning their classes. This integration will also allow for smarter planning. Knowing what classes have already been taken will help to  automatize the process of planning. 
+By the end of this semester, we want to have implemented our minimal viable product. Our minimal viable product is focused on making registering fun and easy. We want the student to be able to quickly find classes that meet their needs in the coming semester(s). We want to provide several ways that students can find their next perfect class, such as by popularity, easiness, and credits. Our stretch goal is the ability to pull planned courses from MyMap. 
