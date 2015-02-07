@@ -14,6 +14,13 @@ Due Date: 31 Jan
              1. Use CAS for authentication
     1. Course Discovery
         1. Improve search functionality
+           1. Generate ideal class layout for selected courses based on user preference
+           1. Include ratings on classes/teachers
+           1. Categories for discovery
+              1. 1 Credit classes
+              1. Rare gems
+              1. 2 Credit classes
+
 
 # 2 - Wants
 1. Server Enhancements
