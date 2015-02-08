@@ -3,7 +3,7 @@ Due Date: 7 Feb
 ![Pert Chart](https://raw.githubusercontent.com/masian/CS-428-Register-BYU/fa39acd427ad0412f54d51947929ea7b25362253/wiki/pert-chart.jpg)
 
 # Gantt Chart 
-![Gantt Chart](https://github.com/masian/CS-428-Register-BYU/blob/master/wiki/gantt.png)
+![Gantt Chart](http://i.imgur.com/2kTdrcq.png)
 
 ##Live chart
 * https://www.tomsplanner.com/public/registerbyu
