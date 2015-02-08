@@ -4,4 +4,4 @@ Due Date: 7 Feb
 
 Gantt Chart 
 * https://www.tomsplanner.com/public/registerbyu
-*  --- After clicking into the link1, please click on the magnifying glass on top left, change it to 'day'.
+* After clicking into the link1, please click on the magnifying glass on top left, change it to 'day'.
