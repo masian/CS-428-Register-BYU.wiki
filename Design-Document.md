@@ -1,1 +1,1 @@
-Design Document can be found in at this Lucid chart [Lucid Chart](https://www.lucidchart.com/invitations/accept/e0a7cfb4-afe5-40a3-aca3-294868e4b7f2)
+Design Document can be found in at this [Lucid ChartPage](https://www.lucidchart.com/invitations/accept/e0a7cfb4-afe5-40a3-aca3-294868e4b7f2)
